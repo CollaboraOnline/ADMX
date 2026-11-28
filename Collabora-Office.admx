@@ -25,6 +25,7 @@
       <definition name="supported_CO_22_05" displayName="$(string.supported_CO_22_05)" />
       <definition name="supported_CO_24_04" displayName="$(string.supported_CO_24_04)" />
       <definition name="supported_CO_25_04" displayName="$(string.supported_CO_25_04)" />
+      <definition name="supported_CO_26_04" displayName="$(string.supported_CO_26_04)" />
       <definition name="supported_LibreOffice_24_8" displayName="$(string.supported_LibreOffice_24_8)" />
       <definition name="supported_LibreOffice_26_8" displayName="$(string.supported_LibreOffice_26_8)" />
     </definitions>
@@ -1227,6 +1228,21 @@
     <policy name="PerformFileExtCheck" class="Both" displayName="$(string.name_PerformFileExtCheck)" explainText="$(string.desc_PerformFileExtCheck)" presentation="$(presentation.PerformFileExtCheck)" key="Software\Policies\LibreOffice\org.openoffice.Office.Common\Misc\PerformFileExtCheck">
       <parentCategory ref="General" />
       <supportedOn ref="supported_CO_22_05" />
+      <elements>
+        <boolean id="Value" valueName="Value">
+          <trueValue>
+            <string>true</string>
+          </trueValue>
+          <falseValue>
+            <string>false</string>
+          </falseValue>
+        </boolean>
+        <boolean id="Final" valueName="Final" />
+      </elements>
+    </policy>
+    <policy name="CrashReport" class="Both" displayName="$(string.name_CrashReport)" explainText="$(string.desc_CrashReport)" presentation="$(presentation.CrashReport)" key="Software\Policies\LibreOffice\org.openoffice.Office.Common\Misc\CrashReport">
+      <parentCategory ref="General" />
+      <supportedOn ref="supported_CO_26_04" />
       <elements>
         <boolean id="Value" valueName="Value">
           <trueValue>

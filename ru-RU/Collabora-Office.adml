@@ -39,6 +39,8 @@
       <string id="desc_ShowTipOfTheDay">Показывать диалог «Совет дня» при запуске. Этот параметр действует только в Collabora Office Classic и LibreOffice.</string>
       <string id="name_PerformFileExtCheck">Check default file associations on startup</string>
       <string id="desc_PerformFileExtCheck">Check on startup whether the ODF file formats (.odt, .ods, .odp) are registered to be opened by default in the office suite, and show the "Default file formats not registered" dialog if they are not (Tools - Options - General - Perform check for default file associations on start-up). This setting only takes effect in Collabora Office Classic and LibreOffice on Windows.</string>
+      <string id="name_CrashReport">Send crash reports</string>
+      <string id="desc_CrashReport">Allow sending crash reports to Collabora. After a crash, the crash report dialog offers to send the crash report (a minidump) to the Collabora crash report server, or to save a copy of it for the support. When disabled, crash reports are only saved on the computer and the dialog offers to save a copy. In Collabora Office Classic this is Tools - Options - General - Send crash reports to Collabora. This setting takes effect in Collabora Office Classic 26.04 and the Collabora Office app for Windows (CODA) 26.04, or higher; the Microsoft Store edition of the app reports crashes through Windows Error Reporting instead.</string>
 
       <string id="category_LDAPConfigBackend">Серверная часть конфигурации LDAP</string>
       <string id="name_LDAPConfigBackendSettings">Каталог пользователей LDAP</string>
@@ -822,6 +824,7 @@ UNC-путь
       <string id="supported_CO_22_05">Collabora Office 22.05 или выше</string>
       <string id="supported_CO_24_04">Collabora Office 24.04 или выше</string>
       <string id="supported_CO_25_04">Collabora Office 25.04 или выше</string>
+      <string id="supported_CO_26_04">Collabora Office 26.04 or higher</string>
       <string id="supported_LibreOffice_24_8">LibreOffice 24.8 или выше</string>
       <string id="supported_LibreOffice_26_8">LibreOffice 26.8 или выше</string>
 
@@ -1083,6 +1086,10 @@ UNC-путь
       <presentation id="PerformFileExtCheck">
         <checkBox refId="Value">Perform check for default file associations on startup</checkBox>
         <checkBox refId="Final">Окончательное</checkBox>
+      </presentation>
+      <presentation id="CrashReport">
+        <checkBox refId="Value">Send crash reports</checkBox>
+        <checkBox refId="Final">Final</checkBox>
       </presentation>
       <presentation id="UseSystemPrintDialog">
         <checkBox refId="Value">Использовать системный диалог печати</checkBox>
