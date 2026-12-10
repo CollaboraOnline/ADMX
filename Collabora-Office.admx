@@ -1225,6 +1225,21 @@
         <boolean id="Final" valueName="Final" />
       </elements>
     </policy>
+    <policy name="ShowWelcomeDialog" class="Both" displayName="$(string.name_ShowWelcomeDialog)" explainText="$(string.desc_ShowWelcomeDialog)" presentation="$(presentation.ShowWelcomeDialog)" key="Software\Policies\LibreOffice\org.openoffice.Setup\Product\WhatsNew">
+      <parentCategory ref="General" />
+      <supportedOn ref="supported_CO_25_04" />
+      <elements>
+        <boolean id="Value" valueName="Value">
+          <trueValue>
+            <string>true</string>
+          </trueValue>
+          <falseValue>
+            <string>false</string>
+          </falseValue>
+        </boolean>
+        <boolean id="Final" valueName="Final" />
+      </elements>
+    </policy>
     <policy name="PerformFileExtCheck" class="Both" displayName="$(string.name_PerformFileExtCheck)" explainText="$(string.desc_PerformFileExtCheck)" presentation="$(presentation.PerformFileExtCheck)" key="Software\Policies\LibreOffice\org.openoffice.Office.Common\Misc\PerformFileExtCheck">
       <parentCategory ref="General" />
       <supportedOn ref="supported_CO_22_05" />
