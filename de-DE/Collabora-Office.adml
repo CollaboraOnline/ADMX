@@ -799,6 +799,8 @@ Pfade in Pfadlisten müssen durch Leerzeichen getrennt werden.</string>
       <string id="desc_CheckDocumentEvents">Warn on load when a document binds an event to a macro</string>
       <string id="name_HelpExtendedTip">Extended tips</string>
       <string id="desc_HelpExtendedTip">Activates the extended help in tooltips</string>
+      <string id="name_HideSendFeedback">Hide Help - Send Feedback</string>
+      <string id="desc_HideSendFeedback">Hides the Help - Send Feedback menu entry and disables the command, so that it cannot be run from a toolbar or a keyboard shortcut either. The command opens an e-mail to Collabora Productivity in Collabora Office Classic, and the web page set in the SendFeedbackURL setting in LibreOffice. When disabled or not configured, the menu entry is shown. This setting only takes effect in Collabora Office Classic and LibreOffice.</string>
       <string id="name_UpdateCheckEnabled">Update check enabled</string>
       <string id="desc_UpdateCheckEnabled">Enable automatic update check. This setting only takes effect in Collabora Office Classic and LibreOffice.</string>
       <string id="name_AutoUpdateEnabled">Automatic update enabled</string>

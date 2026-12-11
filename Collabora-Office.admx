@@ -7289,6 +7289,22 @@
         <boolean id="Final" valueName="Final" />
       </elements>
     </policy>
+    <policy name="HideSendFeedback" class="Both" displayName="$(string.name_HideSendFeedback)" explainText="$(string.desc_HideSendFeedback)" key="Software\Policies\LibreOffice\org.openoffice.Office.Commands\Execute\Disabled\SendFeedback/#replace\Command">
+      <parentCategory ref="CommonHelp" />
+      <supportedOn ref="supported_LibreOffice_4_2" />
+      <enabledList>
+        <item key="Software\Policies\LibreOffice\org.openoffice.Office.Commands\Execute\Disabled\SendFeedback/#replace\Command" valueName="Value">
+          <value>
+            <string>SendFeedback</string>
+          </value>
+        </item>
+        <item key="Software\Policies\LibreOffice\org.openoffice.Office.Commands\Execute\Disabled\SendFeedback/#replace\Command" valueName="Final">
+          <value>
+            <decimal value="1" />
+          </value>
+        </item>
+      </enabledList>
+    </policy>
     <policy name="UpdateCheckEnabled" class="Both" displayName="$(string.name_UpdateCheckEnabled)" explainText="$(string.desc_UpdateCheckEnabled)" presentation="$(presentation.UpdateCheckEnabled)" key="Software\Policies\LibreOffice\org.openoffice.Office.Jobs\Jobs\UpdateCheck\Arguments\AutoCheckEnabled">
       <parentCategory ref="Jobs" />
       <supportedOn ref="supported_LibreOffice_4_2" />
