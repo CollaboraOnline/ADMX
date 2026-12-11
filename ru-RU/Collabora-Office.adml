@@ -799,6 +799,8 @@ UNC-путь
       <string id="desc_CheckDocumentEvents">Предупреждать при загрузке, если документ связывает событие с макросом</string>
       <string id="name_HelpExtendedTip">Расширенные подсказки</string>
       <string id="desc_HelpExtendedTip">Включает расширенную справку во всплывающих подсказках</string>
+      <string id="name_HideSendFeedback">Hide Help - Send Feedback</string>
+      <string id="desc_HideSendFeedback">Hides the Help - Send Feedback menu entry and disables the command, so that it cannot be run from a toolbar or a keyboard shortcut either. The command opens an e-mail to Collabora Productivity in Collabora Office Classic, and the web page set in the SendFeedbackURL setting in LibreOffice. When disabled or not configured, the menu entry is shown. This setting only takes effect in Collabora Office Classic and LibreOffice.</string>
       <string id="name_UpdateCheckEnabled">Проверка обновлений включена</string>
       <string id="desc_UpdateCheckEnabled">Включить автоматическую проверку обновлений. Этот параметр действует только в Collabora Office Classic и LibreOffice.</string>
       <string id="name_AutoUpdateEnabled">Включить автоматическое обновление</string>

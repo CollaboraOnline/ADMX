@@ -37,11 +37,11 @@
       <string id="name_AllowOverrideLocking">Allow override document locking</string>
       <string id="desc_AllowOverrideLocking">Specifies whether the user is allowed to override the document locking mechanism in LibreOffice/Collabora Office. If disabled and the document is already opened by another user, the current user can open a document only as a copy or in read only mode.</string>
       <string id="name_ShowTipOfTheDay">Afficher l'astuce du jour</string>
-      <string id="desc_ShowTipOfTheDay">Show "Tip of the Day" dialog on startup. This setting only takes effect in Collabora Office Classic and LibreOffice.</string>
-      <string id="name_ShowWelcomeDialog">Show Welcome dialog and What's New on startup</string>
-      <string id="desc_ShowWelcomeDialog">Show the Welcome dialog on the first start, where the user chooses the user interface and the appearance, and the What's New dialog or infobar on the first start after a major update. When disabled, neither is shown. Disabling this lets the "Tip of the Day" dialog show on the first start instead, unless that is disabled too. This setting only takes effect in Collabora Office Classic and LibreOffice: the What's New dialog or infobar in Collabora Office Classic 25.04 and LibreOffice 24.8, or higher, the Welcome dialog in Collabora Office Classic 26.04 and LibreOffice 25.8, or higher.</string>
-      <string id="name_PerformFileExtCheck">Check default file associations on startup</string>
-      <string id="desc_PerformFileExtCheck">Check on startup whether the ODF file formats (.odt, .ods, .odp) are registered to be opened by default in the office suite, and show the "Default file formats not registered" dialog if they are not (Tools - Options - General - Perform check for default file associations on start-up). This setting only takes effect in Collabora Office Classic and LibreOffice on Windows.</string>
+      <string id="desc_ShowTipOfTheDay">Affiche la boîte de dialogue « Astuce du jour » au démarrage. Ce paramètre ne s'applique qu'à Collabora Office Classic et LibreOffice.</string>
+      <string id="name_ShowWelcomeDialog">Afficher la boîte de bienvenue et les nouveautés au démarrage</string>
+      <string id="desc_ShowWelcomeDialog">Affiche la boîte de dialogue de bienvenue au premier démarrage, où l'utilisateur choisit l'interface utilisateur et l'apparence, ainsi que la boîte de dialogue ou la barre d'information « Quoi de neuf » au premier démarrage qui suit une mise à jour majeure. Si ce paramètre est désactivé, aucune des deux n'est affichée. La boîte de dialogue « Astuce du jour » peut alors s'afficher dès le premier démarrage, sauf si elle est elle aussi désactivée. Ce paramètre ne s'applique qu'à Collabora Office Classic et LibreOffice : la boîte de dialogue ou la barre d'information « Quoi de neuf » à partir de Collabora Office Classic 25.04 et LibreOffice 24.8, la boîte de dialogue de bienvenue à partir de Collabora Office Classic 26.04 et LibreOffice 25.8.</string>
+      <string id="name_PerformFileExtCheck">Vérifier les associations de fichiers par défaut au démarrage</string>
+      <string id="desc_PerformFileExtCheck">Vérifie au démarrage si les formats de fichier ODF (.odt, .ods, .odp) sont enregistrés pour être ouverts par défaut dans la suite bureautique, et affiche la boîte de dialogue « Formats de fichier par défaut non enregistrés » si ce n'est pas le cas (Outils - Options - Général - Effectuer un contrôle au démarrage). Ce paramètre ne s'applique qu'à Collabora Office Classic et LibreOffice sous Windows.</string>
       <string id="name_CrashReport">Send crash reports</string>
       <string id="desc_CrashReport">Allow sending crash reports to Collabora. After a crash, the crash report dialog offers to send the crash report (a minidump) to the Collabora crash report server, or to save a copy of it for the support. When disabled, crash reports are only saved on the computer and the dialog offers to save a copy. In Collabora Office Classic this is Tools - Options - General - Send crash reports to Collabora. This setting takes effect in Collabora Office Classic 26.04 and the Collabora Office app for Windows (CODA) 26.04, or higher; the Microsoft Store edition of the app reports crashes through Windows Error Reporting instead.</string>
 
@@ -806,7 +806,7 @@ Les variables suivantes peuvent être utilisées:
 Les chemins définis dans une liste doivent être séparés par des espaces.</string>
       <string id="name_ViewerAppMode">Viewer mode</string>
       <string id="desc_ViewerAppMode">Disable all editing capabilities of the application and open all documents read-only.</string>
-      <string id="category_CommonHelp">Help</string>
+      <string id="category_CommonHelp">Aide</string>
       <string id="category_Table">Table</string>
       <string id="category_Jobs">Jobs</string>
       <string id="name_LoadPrinter">Load printer settings with the document</string>
@@ -815,6 +815,8 @@ Les chemins définis dans une liste doivent être séparés par des espaces.</st
       <string id="desc_CheckDocumentEvents">Warn on load when a document binds an event to a macro</string>
       <string id="name_HelpExtendedTip">Extended tips</string>
       <string id="desc_HelpExtendedTip">Activates the extended help in tooltips</string>
+      <string id="name_HideSendFeedback">Masquer Aide - Envoyer un retour d'expérience</string>
+      <string id="desc_HideSendFeedback">Masque l'entrée de menu Aide - Envoyer un retour d'expérience et désactive la commande, qui ne peut alors plus être lancée depuis une barre d'outils ou un raccourci clavier. Dans Collabora Office Classic, la commande ouvre un courriel à destination de Collabora Productivity ; dans LibreOffice, elle ouvre la page web définie par le paramètre SendFeedbackURL. Si ce paramètre est désactivé ou non configuré, l'entrée de menu est affichée. Ce paramètre ne s'applique qu'à Collabora Office Classic et LibreOffice.</string>
       <string id="name_UpdateCheckEnabled">Update check enabled</string>
       <string id="desc_UpdateCheckEnabled">Enable automatic update check. This setting only takes effect in Collabora Office Classic and LibreOffice.</string>
       <string id="name_AutoUpdateEnabled">Automatic update enabled</string>
@@ -1102,11 +1104,11 @@ For example, the following policy requires at least eight characters, including 
         <checkBox refId="Final">Verrouiller le paramètre</checkBox>
       </presentation>
       <presentation id="ShowWelcomeDialog">
-        <checkBox refId="Value">Show Welcome dialog and What's New on startup</checkBox>
-        <checkBox refId="Final">Final</checkBox>
+        <checkBox refId="Value">Afficher la boîte de bienvenue et les nouveautés au démarrage</checkBox>
+        <checkBox refId="Final">Verrouiller le paramètre</checkBox>
       </presentation>
       <presentation id="PerformFileExtCheck">
-        <checkBox refId="Value">Perform check for default file associations on startup</checkBox>
+        <checkBox refId="Value">Effectuer un contrôle des associations de fichiers par défaut au démarrage</checkBox>
         <checkBox refId="Final">Verrouiller le paramètre</checkBox>
       </presentation>
       <presentation id="CrashReport">
